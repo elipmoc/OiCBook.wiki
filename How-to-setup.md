@@ -6,6 +6,21 @@ git clone https://github.com/elipmoc/OiCBook.git
 
 するとプロジェクトが出来上がります。
 
+cd OiCBook
+
 laravelだけ入ってないので、
 
 composer install
+
+して、laravelを各自インストールします。
+
+このcomposer installは何かと言うと、
+
+composer.jsonファイルに書かれていて、かつまだそれが用意されていないファイルをインストールして、依存を解決してくれるすげーコマンドです。
+
+composer.jsonというのは、プロジェクトに必要なファイルが記されたファイルです。
+
+composer installが終わったら
+
+vscodeでプロジェクトを開いて、いつもどおりphp artisan serveして確認してください。
+
