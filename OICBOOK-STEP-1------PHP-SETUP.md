@@ -5,6 +5,6 @@
     composer -V (composer or composer -V)for composer version check
     php -v in the home c:/ for php version check　　　　
     psql -V for the postgres version check
-5.
+
 
 
