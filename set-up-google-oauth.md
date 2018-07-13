@@ -28,9 +28,10 @@ curl.cainfo = "cacert.pemのパス"(例:　"C:\php\cacert.pem")
 https://console.cloud.google.com/apis/credentials/oauthclient/949038812330-34s4ssp4u4hprg657tchs5binkk5mhed.apps.googleusercontent.com?project=gentle-voltage-209614&authuser=4&hl=ja
 
 ## 4 
-.envに追記する
+.envに以下を追記する
 
 GOOGLE_OAUTH_CLIENT_ID=確認したクライアントID
+
 GOOGLE_OAUTH_CLIENT_SECRET=確認したクライアント シークレット
 
 ## 5
