@@ -22,5 +22,7 @@ composer.jsonというのは、プロジェクトに必要なファイルが記�
 
 composer installが終わったら
 
-vscodeでプロジェクトを開いて、いつもどおりphp artisan serveして確認してください。
+php artisan key:generateで暗号化キーの作成。
+
+そしてvscodeでプロジェクトを開いて、いつもどおりphp artisan serveして確認してください。
 
